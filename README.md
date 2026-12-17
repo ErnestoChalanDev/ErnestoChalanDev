@@ -73,4 +73,4 @@ Me interesa seguir aprendiendo, adquirir experiencia profesional y aportar valor
 
 ## 📫 Contacto
 
-- GitHub: [@ErnestoChalan23]((https://github.com/ErnestoChalanDev))
+- Gmail: ernesto.vilches.chalan@gmail.com
