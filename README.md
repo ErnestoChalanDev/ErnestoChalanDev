@@ -1,76 +1,35 @@
-# Hola, soy Ernesto Vilches Chalan 👋
+<img align="right" width="118" src="./assets/bychalan.png" alt="ByChalan">
 
-### Analista Programador Computacional | Desarrollador de Software
+# Ernesto Vilches Chalan
 
-Estudiante de Analista Programador Computacional en **DUOC UC**, interesado en el desarrollo de software, aplicaciones móviles, arquitectura backend, ciberseguridad y computación en la nube.
+**Desarrollo Android y backend** · [Contacto](mailto:ernesto.vilches.chalan@gmail.com) · [Repositorios](https://github.com/ErnestoChalanDev?tab=repositories)
 
-Me encuentro en constante aprendizaje y desarrollo de proyectos académicos y personales, aplicando buenas prácticas de programación, resolución de problemas y nuevas tecnologías.
+Estudio Analista Programador Computacional en **Duoc UC**. Desarrollo aplicaciones móviles con Kotlin y Jetpack Compose. Me interesa que sigan siendo útiles cuando la conexión falla.
 
----
+## Tecnologías
 
-## 🎓 Formación académica
+![Kotlin, Android Studio, Java, Spring, Python, Supabase, PostgreSQL, AWS, Git y Linux](https://skillicons.dev/icons?i=kotlin,androidstudio,java,spring,python,supabase,postgres,aws,git,linux&perline=10)
 
-**DUOC UC – Instituto Profesional**
+Trabajo con **Room y Retrofit** en Android, **Java y Spring Boot** para servicios web y **PostgreSQL** para gestionar datos. También utilizo JavaScript, HTML, CSS y Postman.
 
-- Carrera: Analista Programador Computacional.
-- Escuela de Informática y Telecomunicaciones.
-- Sede Plaza Vespucio.
+## [ESUCAR App](https://github.com/ErnestoChalanDev/ESUCAR-App) · Proyecto en equipo
 
----
+Aplicación Android para la Escuela de Suboficiales de Carabineros. Los estudiantes consultan materiales, registran su avance y conversan con sus docentes.
 
-## 💻 Tecnologías y herramientas
+<p align="center">
+  <img src="./assets/login.png" width="30%" alt="Inicio de sesión en ESUCAR">
+  &nbsp;&nbsp;
+  <img src="./assets/register.png" width="30%" alt="Registro de estudiante o docente en ESUCAR">
+</p>
 
-**Lenguajes de programación**
-- Java
-- Python
-- Kotlin
-- JavaScript
+### ¿Qué pasa si un estudiante pierde la conexión?
 
-**Backend y desarrollo**
-- Spring Boot
-- Microservicios
-- Programación Orientada a Objetos
-- HTML5 y CSS3
+Puede abrir la app y consultar lo último que descargó. La interfaz lee los datos desde **Room** sin esperar al servidor. Para marcar un material como estudiado, la app envía el cambio a **Supabase** y actualiza la copia local cuando el servidor lo confirma.
 
-**Desarrollo móvil**
-- Android Studio
-- Jetpack Compose
+[Ver el código](https://github.com/ErnestoChalanDev/ESUCAR-App) · [Explorar la arquitectura](https://github.com/ErnestoChalanDev/ESUCAR-App#arquitectura)
 
-**Bases de datos**
-- SQL
-- PostgreSQL
-- Supabase
+## Actividad en GitHub
 
-**Cloud Computing e infraestructura**
-- Amazon Web Services (AWS)
-- Linux
-- Computación en la nube
+[![Seguidores](https://img.shields.io/github/followers/ErnestoChalanDev?label=Seguidores&color=04c799&style=flat)](https://github.com/ErnestoChalanDev?tab=followers) [![Estrellas recibidas](https://img.shields.io/github/stars/ErnestoChalanDev?label=Estrellas&color=04c799&style=flat)](https://github.com/ErnestoChalanDev?tab=repositories)
 
-**Herramientas de desarrollo**
-- Git y GitHub
-- Postman
-
----
-
-## 🔐 Áreas de interés
-
-- Desarrollo Backend.
-- Desarrollo de aplicaciones Android.
-- Arquitectura de software y microservicios.
-- Ciberseguridad.
-- Cloud Computing.
-- Diseño y desarrollo de soluciones tecnológicas.
-
----
-
-## 🚀 Objetivo profesional
-
-Continuar fortaleciendo mis conocimientos en ingeniería de software, participar en proyectos tecnológicos y desarrollar soluciones eficientes, escalables y seguras.
-
-Me interesa seguir aprendiendo, adquirir experiencia profesional y aportar valor mediante el desarrollo de software.
-
----
-
-## 📫 Contacto
-
-- Gmail: ernesto.vilches.chalan@gmail.com
+[![Calendario de contribuciones de ErnestoChalanDev](https://ghchart.rshah.org/18bda3/ErnestoChalanDev)](https://github.com/ErnestoChalanDev?tab=overview)
