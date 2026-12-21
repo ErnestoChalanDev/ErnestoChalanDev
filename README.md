@@ -1,76 +1,79 @@
-# Hola, soy Ernesto Vilches Chalan 👋
+<h1 align="center">Ernesto Vilches Chalan</h1>
+<h3 align="center">Software Developer | Backend & Mobile Development</h3>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+%7C+Kotlin;Software+%26+IT+Solutions;Construyendo+soluciones+digitales" alt="Áreas de desarrollo"/></p>
+<p align="center"><a href="https://bychalanxweb.netlify.app/">Sitio web</a> · <a href="mailto:ernesto.vilches.chalan@gmail.com">Contacto</a></p>
 
-### Analista Programador Computacional | Desarrollador de Software
+## 👨‍💻 Sobre mí
 
-Estudiante de Analista Programador Computacional en **DUOC UC**, interesado en el desarrollo de software, aplicaciones móviles, arquitectura backend, ciberseguridad y computación en la nube.
+Estudiante de Analista Programador Computacional en Duoc UC, sede Plaza Vespucio, próximo a cursar el quinto y último semestre. Me enfoco en desarrollo backend, aplicaciones móviles y soluciones informáticas, con interés en ciberseguridad y cloud computing.
 
-Me encuentro en constante aprendizaje y desarrollo de proyectos académicos y personales, aplicando buenas prácticas de programación, resolución de problemas y nuevas tecnologías.
+```text
+Ubicación    : Santiago, Chile
+Formación    : Duoc UC
+Enfoque      : Backend & Mobile Development
+Práctica     : Marzo 2027
+Proyecto     : Sistema de auditorías para jardines infantiles
+```
+
+## 🚀 Proyecto principal | Auditorías Jardín
+
+**Proyecto para un cliente real · En desarrollo**
+
+Solución móvil orientada a digitalizar las auditorías de cocina y salas en jardines infantiles, centralizando registros y evidencias.
+
+Funcionalidades previstas:
+- Autenticación de auditores y selección de sucursal.
+- Listas de verificación de cumplimiento.
+- Registro de observaciones y evidencias fotográficas.
+- Generación de informes PDF.
+- Gestión y consulta de auditorías mediante una plataforma web.
+
+**Stack:** Kotlin · Jetpack Compose · Supabase · PostgreSQL
+
+> Repositorio pendiente de publicación. Se compartirán detalles y demostraciones cuando corresponda, respetando la confidencialidad del cliente.
+
+## 📂 Otros proyectos
+
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| [ESUCAR-App](https://github.com/ErnestoChalanDev/ESUCAR-App) | Proyecto académico de desarrollo móvil | Kotlin, Android |
+| [E-Commerce Backend](https://github.com/BleendDev76/E-Commerce-BackendJava) | Proyecto colaborativo de comercio electrónico | Java |
+| [E-Commerce Frontend](https://github.com/BleendDev76/E-Commerce-FrontendReact) | Proyecto colaborativo de interfaz web | React, JavaScript |
+
+## ⚡ Tech Stack
+
+**Lenguajes**
+
+<img src="https://skillicons.dev/icons?i=java,python,kotlin,js" alt="Java, Python, Kotlin, JavaScript"/>
+
+**Backend y frontend**
+
+<img src="https://skillicons.dev/icons?i=spring,react,html,css" alt="Spring, React, HTML, CSS"/>
+
+APIs REST · Microservicios · Programación orientada a objetos
+
+**Desarrollo móvil y bases de datos**
+
+<img src="https://skillicons.dev/icons?i=androidstudio,postgres,supabase" alt="Android Studio, PostgreSQL, Supabase"/>
+
+Jetpack Compose · SQL
+
+**Cloud y herramientas**
+
+<img src="https://skillicons.dev/icons?i=aws,linux,git,github,postman,vscode" alt="AWS, Linux, Git, GitHub, Postman, VS Code"/>
+
+## 🎓 Certificaciones
+
+- **Ethical Hacker** — Cisco Networking Academy.
+- **Cybersecurity Awareness Professional (CAPC)** — CertiProf.
+
+## 📊 GitHub Analytics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=ErnestoChalanDev&show_icons=true&theme=github_dark&hide_border=true" alt="Estadísticas de GitHub"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErnestoChalanDev&layout=compact&theme=github_dark&hide_border=true" alt="Lenguajes de repositorios"/>
+</p>
 
 ---
 
-## 🎓 Formación académica
-
-**DUOC UC – Instituto Profesional**
-
-- Carrera: Analista Programador Computacional.
-- Escuela de Informática y Telecomunicaciones.
-- Sede Plaza Vespucio.
-
----
-
-## 💻 Tecnologías y herramientas
-
-**Lenguajes de programación**
-- Java
-- Python
-- Kotlin
-- JavaScript
-
-**Backend y desarrollo**
-- Spring Boot
-- Microservicios
-- Programación Orientada a Objetos
-- HTML5 y CSS3
-
-**Desarrollo móvil**
-- Android Studio
-- Jetpack Compose
-
-**Bases de datos**
-- SQL
-- PostgreSQL
-- Supabase
-
-**Cloud Computing e infraestructura**
-- Amazon Web Services (AWS)
-- Linux
-- Computación en la nube
-
-**Herramientas de desarrollo**
-- Git y GitHub
-- Postman
-
----
-
-## 🔐 Áreas de interés
-
-- Desarrollo Backend.
-- Desarrollo de aplicaciones Android.
-- Arquitectura de software y microservicios.
-- Ciberseguridad.
-- Cloud Computing.
-- Diseño y desarrollo de soluciones tecnológicas.
-
----
-
-## 🚀 Objetivo profesional
-
-Continuar fortaleciendo mis conocimientos en ingeniería de software, participar en proyectos tecnológicos y desarrollar soluciones eficientes, escalables y seguras.
-
-Me interesa seguir aprendiendo, adquirir experiencia profesional y aportar valor mediante el desarrollo de software.
-
----
-
-## 📫 Contacto
-
-- Gmail: ernesto.vilches.chalan@gmail.com
+<p align="center"><b>ByChalan | Software & IT Solutions</b><br/>Transformando ideas en soluciones digitales.</p>
