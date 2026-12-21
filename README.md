@@ -62,10 +62,21 @@ Jetpack Compose · SQL
 
 <img src="https://skillicons.dev/icons?i=aws,linux,git,github,postman,vscode" alt="AWS, Linux, Git, GitHub, Postman, VS Code"/>
 
-## 🎓 Certificaciones
+## 🎓 Certificaciones y credenciales profesionales
 
-- **Ethical Hacker** — Cisco Networking Academy.
-- **Cybersecurity Awareness Professional (CAPC)** — CertiProf.
+| Credencial | Institución | Vigencia / emisión |
+| --- | --- | --- |
+| Ethical Hacking Professional Certification (CEHPC™) | CertiProf | Vence: 10/09/2029 |
+| Cybersecurity Foundation Professional Certification (CSFPC™) | CertiProf | Vence: 30/06/2029 |
+| Cybersecurity Awareness Professional Certification (CAPC™) | CertiProf | Vence: 03/06/2029 |
+| Ethical Hacker | Cisco Networking Academy | Emitida: 10/06/2026 |
+
+### Participación y formación continua
+
+- Cisco Networking Academy Learn-A-Thon 2026 — Cisco · 10/07/2026.
+- Cisco Networking Academy Learn-A-Thon 2025 — Cisco · 08/07/2026.
+
+[Perfil de credenciales en Credly](https://www.credly.com/users/ernesto-vilches-chalan)
 
 ## 📊 GitHub Analytics
 
