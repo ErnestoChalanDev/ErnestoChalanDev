@@ -71,8 +71,11 @@ Jetpack Compose · SQL
 | Certificación Profesional en Concienciación sobre Ciberseguridad (CAPC™) | CertiProf | Vence: 03/06/2029 |
 | Hacker ético | Cisco Networking Academy | Emitida: 10/06/2026 |
 
-### Participación y formación continua
+### Cursos y formación continua
 
+- Hacker ético — Cisco Networking Academy / Duoc UC.
+- Ciberseguridad defensiva.
+- CyberGames — Cisco Networking Academy / Duoc UC.
 - Maratón de aprendizaje de Cisco Networking Academy 2026 — Cisco · 10/07/2026.
 - Maratón de aprendizaje de Cisco Networking Academy 2025 — Cisco · 08/07/2026.
 
