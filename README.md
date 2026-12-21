@@ -1,11 +1,11 @@
 <h1 align="center">Ernesto Vilches Chalan</h1>
 <h3 align="center">Software Developer | Backend & Mobile Development</h3>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+%7C+Kotlin;Software+%26+IT+Solutions;Construyendo+soluciones+digitales" alt="Áreas de desarrollo"/></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+%7C+Kotlin+%7C+Supabase;Software+%26+IT+Solutions;Construyendo+soluciones+digitales" alt="Áreas de desarrollo"/></p>
 <p align="center"><a href="https://bychalanxweb.netlify.app/">Sitio web</a> · <a href="mailto:ernesto.vilches.chalan@gmail.com">Contacto</a></p>
 
 ## 👨‍💻 Sobre mí
 
-Estudiante de Analista Programador Computacional en Duoc UC, sede Plaza Vespucio, próximo a cursar el quinto y último semestre. Me enfoco en desarrollo backend, aplicaciones móviles y soluciones informáticas, con interés en ciberseguridad y cloud computing.
+Estudiante de Analista Programador Computacional en Duoc UC, sede Plaza Vespucio, próximo a cursar el quinto y último semestre. Me enfoco en desarrollo backend, aplicaciones móviles y soluciones informáticas, con interés en ciberseguridad y cloud computing. Trabajo con **Supabase** como plataforma backend, utilizando PostgreSQL, autenticación de usuarios y gestión de datos para aplicaciones móviles y web.
 
 ```text
 Ubicación    : Santiago, Chile
