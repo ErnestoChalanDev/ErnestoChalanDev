@@ -1,16 +1,16 @@
 <h1 align="center">Ernesto Vilches Chalan</h1>
-<h3 align="center">Software Developer | Backend & Mobile Development</h3>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+%7C+Kotlin+%7C+Supabase;Software+%26+IT+Solutions;Construyendo+soluciones+digitales" alt="Áreas de desarrollo"/></p>
+<h3 align="center">Desarrollador de software | Backend y aplicaciones móviles</h3>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+%7C+Kotlin+%7C+Supabase;Desarrollo+de+soluciones+inform%C3%A1ticas;Construyendo+soluciones+digitales" alt="Áreas de desarrollo"/></p>
 <p align="center"><a href="https://bychalanxweb.netlify.app/">Sitio web</a> · <a href="mailto:ernesto.vilches.chalan@gmail.com">Contacto</a></p>
 
 ## 👨‍💻 Sobre mí
 
-Estudiante de Analista Programador Computacional en Duoc UC, sede Plaza Vespucio, próximo a cursar el quinto y último semestre. Me enfoco en desarrollo backend, aplicaciones móviles y soluciones informáticas, con interés en ciberseguridad y cloud computing. Trabajo con **Supabase** como plataforma backend, utilizando PostgreSQL, autenticación de usuarios y gestión de datos para aplicaciones móviles y web.
+Estudiante de Analista Programador Computacional en Duoc UC, sede Plaza Vespucio, próximo a cursar el quinto y último semestre. Me enfoco en desarrollo backend, aplicaciones móviles y soluciones informáticas, con interés en ciberseguridad y computación en la nube. Trabajo con **Supabase** como plataforma backend, utilizando PostgreSQL, autenticación de usuarios y gestión de datos para aplicaciones móviles y web.
 
 ```text
 Ubicación    : Santiago, Chile
 Formación    : Duoc UC
-Enfoque      : Backend & Mobile Development
+Enfoque      : Backend y desarrollo móvil
 Práctica     : Marzo 2027
 Proyecto     : Sistema de auditorías para jardines infantiles
 ```
@@ -28,7 +28,7 @@ Funcionalidades previstas:
 - Generación de informes PDF.
 - Gestión y consulta de auditorías mediante una plataforma web.
 
-**Stack:** Kotlin · Jetpack Compose · Supabase · PostgreSQL
+**Tecnologías:** Kotlin · Jetpack Compose · Supabase · PostgreSQL
 
 > Repositorio pendiente de publicación. Se compartirán detalles y demostraciones cuando corresponda, respetando la confidencialidad del cliente.
 
@@ -40,7 +40,7 @@ Funcionalidades previstas:
 | [E-Commerce Backend](https://github.com/BleendDev76/E-Commerce-BackendJava) | Proyecto colaborativo de comercio electrónico | Java |
 | [E-Commerce Frontend](https://github.com/BleendDev76/E-Commerce-FrontendReact) | Proyecto colaborativo de interfaz web | React, JavaScript |
 
-## ⚡ Tech Stack
+## ⚡ Tecnologías y herramientas
 
 **Lenguajes**
 
@@ -58,7 +58,7 @@ APIs REST · Microservicios · Programación orientada a objetos
 
 Jetpack Compose · SQL
 
-**Cloud y herramientas**
+**Computación en la nube y herramientas**
 
 <img src="https://skillicons.dev/icons?i=aws,linux,git,github,postman,vscode" alt="AWS, Linux, Git, GitHub, Postman, VS Code"/>
 
@@ -66,19 +66,19 @@ Jetpack Compose · SQL
 
 | Credencial | Institución | Vigencia / emisión |
 | --- | --- | --- |
-| Ethical Hacking Professional Certification (CEHPC™) | CertiProf | Vence: 10/09/2029 |
-| Cybersecurity Foundation Professional Certification (CSFPC™) | CertiProf | Vence: 30/06/2029 |
-| Cybersecurity Awareness Professional Certification (CAPC™) | CertiProf | Vence: 03/06/2029 |
-| Ethical Hacker | Cisco Networking Academy | Emitida: 10/06/2026 |
+| Certificación Profesional en Hacking Ético (CEHPC™) | CertiProf | Vence: 10/09/2029 |
+| Certificación Profesional en Fundamentos de Ciberseguridad (CSFPC™) | CertiProf | Vence: 30/06/2029 |
+| Certificación Profesional en Concienciación sobre Ciberseguridad (CAPC™) | CertiProf | Vence: 03/06/2029 |
+| Hacker ético | Cisco Networking Academy | Emitida: 10/06/2026 |
 
 ### Participación y formación continua
 
-- Cisco Networking Academy Learn-A-Thon 2026 — Cisco · 10/07/2026.
-- Cisco Networking Academy Learn-A-Thon 2025 — Cisco · 08/07/2026.
+- Maratón de aprendizaje de Cisco Networking Academy 2026 — Cisco · 10/07/2026.
+- Maratón de aprendizaje de Cisco Networking Academy 2025 — Cisco · 08/07/2026.
 
 [Perfil de credenciales en Credly](https://www.credly.com/users/ernesto-vilches-chalan)
 
-## 📊 GitHub Analytics
+## 📊 Estadísticas de GitHub
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=ErnestoChalanDev&show_icons=true&theme=github_dark&hide_border=true" alt="Estadísticas de GitHub"/>
@@ -87,4 +87,4 @@ Jetpack Compose · SQL
 
 ---
 
-<p align="center"><b>ByChalan | Software & IT Solutions</b><br/>Transformando ideas en soluciones digitales.</p>
+<p align="center"><b>ByChalan | Desarrollo de software y soluciones informáticas</b><br/>Transformando ideas en soluciones digitales.</p>
